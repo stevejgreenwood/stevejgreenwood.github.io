@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Tesla sign-in complete</title>
+<style>body{font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:560px;margin:40px auto;padding:0 16px}code{word-break:break-all;background:#f3f3f3;padding:8px;display:block}</style></head>
+<body><h2>Tesla access approved</h2><p id="m">Copy the line below and send it back in chat.</p><code id="c"></code>
+<script>var p=new URLSearchParams(location.search);var c=p.get('code'),s=p.get('state'),e=p.get('error');
+document.getElementById('c').textContent=e?('error='+e):('code='+c+'&state='+s);</script></body></html>
